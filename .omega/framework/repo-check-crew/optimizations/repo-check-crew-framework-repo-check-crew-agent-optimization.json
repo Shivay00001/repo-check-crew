@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "description": "Baseline candidate generated from a code-first Omega agent.",
+      "id": "repo-check-crew-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "agentId": "repo-check-crew",
+            "bundleId": "repo-check-crew-framework",
+            "role": "baseline"
+          }
+        }
+      },
+      "spec": "../agents/repo-check-crew.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedScenarios": 0,
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "evalSuites": [
+    "../evals/repo-check-crew-framework-repo-check-crew-agent-eval.json"
+  ],
+  "id": "repo-check-crew-framework-repo-check-crew-agent-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "agentId": "repo-check-crew",
+        "bundleId": "repo-check-crew-framework",
+        "optimizer": "agent"
+      }
+    }
+  }
+}
