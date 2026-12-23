@@ -1,0 +1,43 @@
+{
+  "agents": [
+    "../agents/repo-check-crew.json"
+  ],
+  "candidates": [
+    {
+      "agents": [
+        "../agents/repo-check-crew.json"
+      ],
+      "description": "Baseline candidate generated from a code-first Omega workflow.",
+      "id": "repo-check-crew-workflow-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "repo-check-crew-framework",
+            "role": "baseline",
+            "workflowId": "repo-check-crew-workflow"
+          }
+        }
+      },
+      "workflow": "../workflows/repo-check-crew-workflow.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "id": "repo-check-crew-framework-repo-check-crew-workflow-workflow-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "bundleId": "repo-check-crew-framework",
+        "optimizer": "workflow",
+        "workflowId": "repo-check-crew-workflow"
+      }
+    }
+  },
+  "workflowEvalSuites": [
+    "../workflow-evals/repo-check-crew-framework-repo-check-crew-workflow-workflow-eval.json"
+  ]
+}
